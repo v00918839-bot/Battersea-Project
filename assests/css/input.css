@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-maroon: #7D0A22;
+  --color-brand-yellow: #F3E03B;
+  --color-brand-green: #1B432C;
+  --color-brand-cream: #FAF6EB;
+  --color-brand-dark: #111111;
+  --color-brand-muted: #444444;
+
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Inter", sans-serif;
+}

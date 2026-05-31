@@ -1,31 +1,1778 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Prrophecy - Decoding Destiny with Science</title>
-    <!-- Google Fonts Links  -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-    <!-- Main Style Link -->
-    <link rel="stylesheet" href="assets/css/style.css">
-</head>
-<body>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
 
-    <!-- Top bar -->
-    <div class="top-strip">
-        <div class="top-strip__content">
-            <span>Any Queries?</span>
-            <a href="tel:+919065705311" class="top-strip__link">
-                <img src="assets/images/whatsapp-icon.svg" alt="" class="top-strip__icon">
-                Call / WhatsApp on: +91 9065705311
-            </a>
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome CDN Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!--  Google Fonts Links -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="bg-brand-cream text-brand-dark antialiased overflow-x-hidden">
+    <!--  header  -->
+    <header class="w-full">
+
+        <div
+            class="w-full font-['Poppins'] bg-gradient-to-r from-[#7D0A22] 55%, via-[#900F29] 95%, to-[#DCA128] 20%] flex justify-center items-center px-4 md:px-12 py-2 text-white font-body">
+            <div class="flex items-center gap-2 text-xs md:text-sm font-medium">
+                <span class="opacity-95 font-semibold">Any Queries?</span>
+                <a href="https://wa.me/919065705311" target="_blank"
+                    class="flex items-center gap-1.5 font-bold hover:opacity-80 transition duration-200">
+                    <i class="fa-brands fa-whatsapp text-base group-hover:scale-110 transition-transform"></i>
+                    Call / WhatsApp on: +91 9065705311
+                </a>
+            </div>
+        </div>
+
+        <div class="w-full bg-white px-4 md:px-10 py-4 shadow-2xs border-b border-gray-100/60 font-['Poppins']">
+            <div class="max-w-[1440px] mx-auto flex flex-col xl:flex-row justify-between items-center gap-4">
+
+                <div class="flex items-center gap-3 self-start xl:self-auto">
+                    <div class="w-14 h-14 shrink-0">
+                        <img src="assests/images/logo1.png" alt="The Prrophecy Logo"
+                            class="w-full h-full object-contain">
+                    </div>
+                    <div class="flex flex-col gap-1 text-left xl:text-center leading-none">
+                        <h1
+                            class="text-2xl md:text-[26px] font-black tracking-tight text-[#1B432C] font-heading leading-tight">
+                            THE PRROPHECY
+                        </h1>
+                        <p
+                            class="text-[10px] md:text-xs font-bold tracking-widest text-[#8EC641] uppercase leading-none mt-1">
+                            Decoding Destiny with Science
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 md:gap-5 w-full xl:w-auto">
+
+                    <div
+                        class="relative bg-[url('assests/images/tagicon.png')] bg-cover bg-center bg-no-repeat pl-4 pr-10 py-1.5 rounded-l-lg flex items-center gap-3 min-w-[200px] h-[52px]">
+
+                        <div
+                            class="w-8 h-8 shrink-0 bg-[#FCD34D]/20 rounded-full flex items-center justify-center text-sm">
+                            <img src="assests/images/3star-Man.png" alt="">
+                        </div>
+
+                        <div class="flex flex-col relative z-10">
+                            <span class="text-[#7D0A22] font-black text-base leading-none tracking-tight">19+</span>
+                            <span class="text-[10px] text-gray-500 font-bold uppercase tracking-wide mt-0.5">Years of
+                                Experience</span>
+                        </div>
+                    </div>
+
+                    <nav class="flex items-center gap-2 md:gap-3">
+                        <a href="#"
+                            class="flex flex-col items-center justify-end w-[72px] h-[54px] bg-[#FFF8E7] rounded-t-full pb-1.5 border border-b-0 border-[#FCEECA]/40 shadow-2xs hover:bg-[#FCEECA]/50 transition duration-200 group">
+                            <div
+                                class="w-6 h-6 mb-1 bg-gray-200/50 rounded flex items-center justify-center text-xs group-hover:scale-105 transition-transform">
+                                📚</div>
+                            <span class="text-[11px] font-extrabold text-brand-dark tracking-wide">Courses</span>
+                        </a>
+
+                        <a href="#"
+                            class="flex flex-col items-center justify-end w-[72px] h-[54px] bg-[#FFF8E7] rounded-t-full pb-1.5 border border-b-0 border-[#FCEECA]/40 shadow-2xs hover:bg-[#FCEECA]/50 transition duration-200 group">
+                            <div
+                                class="w-6 h-6 mb-1 bg-gray-200/50 rounded flex items-center justify-center text-xs group-hover:scale-105 transition-transform">
+                                🛍️</div>
+                            <span class="text-[11px] font-extrabold text-brand-dark tracking-wide">Shop</span>
+                        </a>
+
+                        <a href="#"
+                            class="flex flex-col items-center justify-end w-[72px] h-[54px] bg-[#FFF8E7] rounded-t-full pb-1.5 border border-b-0 border-[#FCEECA]/40 shadow-2xs hover:bg-[#FCEECA]/50 transition duration-200 group">
+                            <div
+                                class="w-6 h-6 mb-1 bg-gray-200/50 rounded flex items-center justify-center text-xs group-hover:scale-105 transition-transform">
+                                🧮</div>
+                            <span class="text-[11px] font-extrabold text-brand-dark tracking-wide">Calculator</span>
+                        </a>
+
+                        <a href="#"
+                            class="flex flex-col items-center justify-end w-[72px] h-[54px] bg-[#FFF8E7] rounded-t-full pb-1.5 border border-b-0 border-[#FCEECA]/40 shadow-2xs hover:bg-[#FCEECA]/50 transition duration-200 group">
+                            <div
+                                class="w-6 h-6 mb-1 bg-gray-200/50 rounded flex items-center justify-center text-xs group-hover:scale-105 transition-transform">
+                                ❓</div>
+                            <span class="text-[11px] font-extrabold text-brand-dark tracking-wide">Ask</span>
+                        </a>
+                    </nav>
+                </div>
+
+                <a href="tel:+919065705311"
+                    class="bg-[#1B432C] hover:bg-[#153523] text-white font-body font-bold text-xs md:text-sm px-5 py-3 rounded-full flex items-center gap-2.5 transition duration-300 transform hover:-translate-y-0.5 shadow-md">
+                    <div class="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-[10px]">
+                        <i class="fa-solid fa-phone-volume" style="color: rgb(255, 255, 255);"></i>
+                    </div>
+                    Talk to Astrologer
+                </a>
+            </div>
+        </div>
+
+        <nav class="w-full bg-[#F3F4F6] border-b border-gray-200 hidden lg:block px-6 font-['Poppins']">
+            <div
+                class="max-w-[1200px] mx-auto flex justify-between items-center py-3.5 text-[11px] md:text-xs tracking-wider font-extrabold text-gray-800 font-body uppercase">
+                <a href="#" class="hover:text-[#7D0A22] transition duration-200">About Dr. Deobdut Choudharry</a>
+
+                <div
+                    class="relative group cursor-pointer flex items-center gap-1 hover:text-[#7D0A22] transition duration-200">
+                    <span>Our Services</span>
+                    <svg class="w-3 h-3 text-gray-500 group-hover:text-[#7D0A22]" fill="none" stroke="currentColor"
+                        stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+
+                <div
+                    class="relative group cursor-pointer flex items-center gap-1 hover:text-[#7D0A22] transition duration-200">
+                    <span>Astrology Courses</span>
+                    <svg class="w-3 h-3 text-gray-500 group-hover:text-[#7D0A22]" fill="none" stroke="currentColor"
+                        stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+
+                <a href="#" class="hover:text-[#7D0A22] transition duration-200">Book Consultations</a>
+                <a href="#" class="hover:text-[#7D0A22] transition duration-200">Gallery</a>
+                <a href="#" class="hover:text-[#7D0A22] transition duration-200">Blogs</a>
+                <a href="#" class="hover:text-[#7D0A22] transition duration-200">Contact Us</a>
+            </div>
+        </nav>
+
+    </header>
+
+    <!-- hero section -->
+    <section class="w-full px-4 md:px-12 py-8 bg-[#FAF6EB]">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-4 gap-6 items-stretch">
+
+            <div
+                class="lg:col-span-3 bg-[#F3E03B] rounded-[24px] p-6 sm:p-10 md:p-12 relative overflow-hidden flex flex-col justify-between min-h-[480px] md:min-h-[540px] shadow-xs">
+
+                <div class="absolute inset-0 opacity-100 pointer-events-none mix-blend-multiply">
+                    <img src="assests/images/yellow-banner1.png" alt=""
+                        class="w-full h-full object-cover object-center">
+                </div>
+
+                <div class="relative z-10 max-w-xl font-[Source_Serif_Pro]">
+                    <span
+                        class=" inline-block bg-white/40 backdrop-blur-md text-[#111111] px-5 py-2 rounded-full text-xs md:text-sm font-bold tracking-wide mb-6 shadow-2xs border border-white/20">
+                        Welcome to The Prrophecy
+                    </span>
+
+                    <h2
+                        class=" font-[Source_Serif_Pro] text-3xl sm:text-3xl md:text-5xl lg:text-[54px] font-black text-[#1B432C] font-heading leading-[1.15] tracking-tight mb-5">
+                        Unlock Clarity Through Palmistry & Numerology
+                    </h2>
+
+                    <p
+                        class="font-[Source_Serif_Pro] text-[#111111]/80 font-medium text-sm md:text-base max-w-md leading-relaxed mb-8">
+                        Get accurate guidance from Dr. Deobdut Choudharry, a trusted expert with <span
+                            class="font-bold text-[#7D0A22]">19+ years</span> of experience.
+                    </p>
+                </div>
+
+                <div class="relative z-10 mt-auto font-['Poppins']">
+                    <a href="#contact"
+                        class="inline-flex items-center gap-3 bg-[#1B432C] hover:bg-[#153523] text-white font-bold text-xs md:text-sm px-6 py-4 rounded-full shadow-md transition duration-300 transform hover:-translate-y-0.5 group">
+                        <div class="w-5 h-5 rounded-full bg-white/20 flex items-center justify-center">
+                            <svg class="w-3 h-3 fill-current text-white" viewBox="0 0 24 24">
+                                <path
+                                    d="M20 15.5c-1.2 0-2.4-.2-3.6-.6-.3-.1-.7 0-1 .2l-2.2 2.2c-2.8-1.4-5.1-3.8-6.5-6.6l2.2-2.2c.3-.3.4-.7.2-1-.3-1.1-.5-2.3-.5-3.5 0-.6-.4-1-1-1H4c-.6 0-1 .4-1 1 0 9.4 7.6 17 17 17 .6 0 1-.4 1-1v-3.5c0-.6-.4-1-1-1z" />
+                            </svg>
+                        </div>
+                        Contact Us Today
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div
+                    class="absolute bottom-0 right-10 w-full sm:w-[50%] md:w-[45%] lg:w-[45%] h-[75%] sm:h-full flex items-end justify-end pointer-events-none z-0">
+                    <img src="assests/images/Man.png" alt="Dr. Deobdut Choudharry"
+                        class="max-h-full w-auto object-contain object-bottom">
+                </div>
+            </div>
+
+            <div
+                class="lg:col-span-1 bg-[#7D0A22] text-white rounded-[24px] p-6 flex flex-col justify-between relative overflow-hidden shadow-xl min-h-[480px]">
+
+                <div class="absolute inset-0 opacity-90 pointer-events-none">
+                    <img src="assests/images/Rectangle-red.png" alt="" class="w-full h-full object-cover">
+                </div>
+
+                <!-- <div class="relative z-10 text-center w-full pt-4 md:pt-6 pb-4 md:pb-6"> -->
+                <div class="relative z-10 text-center w-full pt-4 md:pt-6 pb-4 md:pb-6 font-['Poppins']">
+
+                    <button
+                        class=" mt-20 md:mt-22 bg-[#F3E03B] hover:bg-[#dcb524] text-[#111111] font-extrabold text-xs px-5 py-2.5 rounded-full inline-flex items-center gap-2 shadow-xs transition duration-200 transform hover:scale-102">
+                        Calculate Now
+                        <svg class="w-3.5 h-3.5 stroke-current" fill="none" stroke-width="3" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                        </svg>
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- services section -->
+    <section class="w-full px-4 md:px-12 py-16 relative overflow-hidden bg-[#FAF6EB] font-[Playfair_Display]">
+
+        <!-- Seamless Absolute Celestial Background Overlay Texture -->
+        <div class="absolute inset-0 opacity-100 pointer-events-none mix-blend-multiply bg-cover bg-center"
+            style="background-image: url('assests/images/Service-temp.png');">
+        </div>
+
+        <!-- Section Context Header Content Wrapper -->
+        <div class="font-[Playfair_Display] relative z-10 max-w-3xl mx-auto text-center mb-12">
+            <span class="block text-sm font-bold tracking-wider text-[#7D0A22] mb-2">
+                Our Best
+            </span>
+            <h2 class="font-[Playfair_Display] text-3xl md:text-5xl font-black text-[#111111] tracking-wide mb-4">
+                Our Services
+            </h2>
+            <p
+                class="text-sm md:text-base font-medium text-gray-600 font-['Playfair Display'] max-w-2xl mx-auto leading-relaxed">
+                At The Prophecy, we offer authentic, result-oriented learning and guidance in ancient occult sciences to
+                help you understand your life path with clarity.
+            </p>
+        </div>
+
+        <!-- Multi-Column Response Grid Layer -->
+        <div
+            class="relative z-10 max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+
+            <!-- CARD 1: Palmistry Consultations (Maroon CTA Accent Variant) -->
+            <div class="flex flex-col justify-between items-center text-center group">
+                <div class="w-full">
+                    <!-- Rounded Thumbnail Mask Frame -->
+                    <div class="w-full h-48 md:h-52 rounded-[16px] overflow-hidden shadow-xs mb-4">
+                        <img src="assests/images/Service1.png" alt="Palmistry Consultations"
+                            class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                    </div>
+                    <h3
+                        class="text-lg md:text-xl font-bold font-heading text-[#111111] tracking-wide mb-2.5 font-['Playfair Display']">
+                        Palmistry Consultations
+                    </h3>
+                    <p
+                        class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed px-2 mb-6 font-['Poppins']">
+                        Get accurate insights into your life, health, career, relationships, and destiny through expert
+                        palm readings.
+                    </p>
+                </div>
+
+                <!-- Maroon Filled Variant CTA Button Button -->
+                <a href="#"
+                    class="w-full max-w-[240px] bg-[#7D0A22] hover:bg-[#65081B] text-white font-body font-bold text-xs py-3 rounded-full flex items-center justify-center gap-2 transition duration-300 transform hover:-translate-y-0.5 shadow-sm">
+                    Read More
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </a>
+            </div>
+
+            <!-- CARD 2: Numerology Analysis -->
+            <div class="flex flex-col justify-between items-center text-center group">
+                <div class="w-full">
+                    <div class="w-full h-48 md:h-52 rounded-[16px] overflow-hidden shadow-xs mb-4">
+                        <img src="assests/images/Service2.png" alt="Numerology Analysis"
+                            class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                    </div>
+                    <h3
+                        class="text-lg md:text-xl font-bold font-heading text-[#111111] tracking-wide mb-2.5 font-['Playfair Display']">
+                        Numerology Analysis
+                    </h3>
+                    <p
+                        class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed px-2 mb-6 font-['Poppins']">
+                        Discover the power of your numbers and receive practical remedies to balance energies and
+                        improve life outcomes.
+                    </p>
+                </div>
+
+                <!-- Yellow Accent Variant CTA Button Button -->
+                <a href="#"
+                    class="w-full max-w-[240px] bg-[#F3E03B] hover:bg-[#dcb524] text-[#111111] font-body font-bold text-xs py-3 rounded-full flex items-center justify-center gap-2 transition duration-300 transform hover:-translate-y-0.5 shadow-sm">
+                    <svg class="w-3.5 h-3.5 stroke-current" fill="none" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                    Read More
+                </a>
+            </div>
+
+            <!-- CARD 3: Palmistry & Numerology -->
+            <div class="flex flex-col justify-between items-center text-center group">
+                <div class="w-full">
+                    <div class="w-full h-48 md:h-52 rounded-[16px] overflow-hidden shadow-xs mb-4">
+                        <img src="assests/images/Service3.png" alt="Palmistry & Numerology"
+                            class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                    </div>
+                    <h3
+                        class="text-lg md:text-xl font-bold font-heading text-[#111111] tracking-wide mb-2.5 font-['Playfair Display']">
+                        Palmistry & Numerology
+                    </h3>
+                    <p
+                        class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed px-2 mb-6 font-['Poppins']">
+                        Learn these ancient sciences with clarity, logic, and hands-on training directly from Dr.
+                        Deobdut Choudharry.
+                    </p>
+                </div>
+
+                <a href="#"
+                    class="w-full max-w-[240px] bg-[#F3E03B] hover:bg-[#dcb524] text-[#111111] font-body font-bold text-xs py-3 rounded-full flex items-center justify-center gap-2 transition duration-300 transform hover:-translate-y-0.5 shadow-sm">
+                    <svg class="w-3.5 h-3.5 stroke-current" fill="none" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                    Read More
+                </a>
+            </div>
+
+            <!-- CARD 4: Personal Life Guidance -->
+            <div class="flex flex-col justify-between items-center text-center group">
+                <div class="w-full">
+                    <div class="w-full h-48 md:h-52 rounded-[16px] overflow-hidden shadow-xs mb-4">
+                        <img src="assests/images/Service4.png" alt="Personal Life Guidance"
+                            class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                    </div>
+                    <h3
+                        class="text-lg md:text-xl font-bold font-heading text-[#111111] tracking-wide mb-2.5 font-['Playfair Display']">
+                        Personal Life Guidance
+                    </h3>
+                    <p
+                        class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed px-2 mb-6 font-['Poppins']">
+                        Receive customized advice and easy-to-follow remedies for emotional balance, decision-making,
+                        and spiritual growth.
+                    </p>
+                </div>
+
+                <a href="#"
+                    class="w-full max-w-[240px] bg-[#F3E03B] hover:bg-[#dcb524] text-[#111111] font-body font-bold text-xs py-3 rounded-full flex items-center justify-center gap-2 transition duration-300 transform hover:-translate-y-0.5 shadow-sm">
+                    <svg class="w-3.5 h-3.5 stroke-current" fill="none" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                    </svg>
+                    Read More
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Biography section -->
+    <section class="w-full px-4 md:px-12 py-24 bg-[#FAF6EB] relative overflow-hidden font-body">
+
+        <div
+            class="absolute left-0 -top-16 md:-top-24 w-20 sm:w-45 md:w-60 h-[110%] pointer-events-none z-30 opacity-90 mix-blend-multiply">
+            <img src="assests/images/bio-left.png" alt="" class="w-full h-full object-contain object-left">
+        </div>
+
+        <div
+            class="max-w-[1320px] mx-auto bg-white rounded-[24px] border border-gray-100 shadow-sm relative z-10 grid grid-cols-1 lg:grid-cols-11 items-center">
+
+            <div class="lg:col-span-9 p-6 sm:p-10 md:py-8 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+
+                <div class="md:col-span-5 relative flex justify-center items-center py-2">
+                    <div class="absolute inset-0 w-full h-[90%] opacity-90 pointer-events-none scale-125">
+                        <img src="assests/images/About-astrology-circle-orance-dots.png" alt=""
+                            class="w-full h-full object-contain">
+                    </div>
+                    <div
+                        class="relative z-10 w-full max-w-[380px] md:max-w-[420px] lg:max-w-full rounded-2xl overflow-hidden shadow-2xs transition-transform duration-500 ease-out hover:scale-[1.02]">
+                        <img src="assests/images/Man-degree.png" alt="Dr. Deobdut Choudharry Certification Portrait"
+                            class="w-full h-auto object-cover">
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 flex flex-col justify-center">
+                    <span
+                        class="text-xs md:text-sm font-bold tracking-wider text-[#7D0A22] font-[Playfair_Display] mb-2 block">
+                        About Us
+                    </span>
+                    <h2
+                        class="text-2xl md:text-3xl lg:text-[34px] font-black text-[#111111] font-[Playfair_Display] tracking-wide mb-4 leading-tight">
+                        About Dr. Deobdut Choudharry
+                    </h2>
+
+                    <div
+                        class="text-xs md:text-sm font-medium text-gray-700 font-body leading-relaxed space-y-4 font-[Inter]">
+                        <p>
+                            I am Dr. Deobdut Choudharry, a Palmistry and Numerology teacher with more than <span
+                                class="font-bold text-[#7D0A22]">19 years</span> of experience in the field of occult
+                            sciences. I have completed my PhD from Maharishi College of Vedic Astrology, where I wrote
+                            my thesis on the Lifeline. Over the years, I have dedicated my work to understanding the
+                            deeper meanings hidden in our hands, numbers, and energies.
+                        </p>
+                        <p>
+                            I am the founder and mentor of "The Prophecy", where I teach students the true art of
+                            Palmistry and Numerology with clarity, logic, and spiritual understanding. Many students
+                            learn under my guidance, and I also share practical remedies that help people balance their
+                            life, mind, and destiny.
+                        </p>
+                    </div>
+
+                    <div class="mt-6">
+                        <a href="#"
+                            class="inline-flex items-center gap-2.5 bg-[#7D0A22] hover:bg-[#65081B] text-white font-['Poppins'] font-bold text-xs md:text-sm px-6 py-3 rounded-full shadow-sm transition duration-300 transform hover:-translate-y-0.5 group">
+                            <svg class="w-4 h-4 transform group-hover:translate-x-0.5 transition-transform" fill="none"
+                                stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3">
+                                </path>
+                            </svg>
+                            Know About Us
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div
+                class="lg:col-span-2 w-full lg:absolute lg:right-0 lg:top-1/2 lg:-translate-y-1/2 lg:h-[calc(100%+78px)]
+         bg-[#7D0A22] text-white p-12 py-8 flex flex-col justify-center items-center gap-1 relative shadow-xl border border-[#65081B]/20 rounded-[24px] lg:w-[18%] z-20">
+
+                <div
+                    class="flex flex-col items-center justify-center text-center relative z-20 group w-48 h-48 shrink-0">
+                    <img src="assests/images/aboutCircle.png" alt=""
+                        class="w-full h-full opacity-90 object-contain absolute inset-0 z-0 select-none pointer-events-none">
+                    <div
+                        class="w-26 h-26 rounded-full bg-white text-[#7D0A22] flex flex-col justify-center items-center border-4 border-white/20 shadow-sm transition duration-300 group-hover:scale-105 relative z-10">
+                        <span
+                            class="text-sm font-black tracking-tighter leading-none font-[Playfair_Display]">19+</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight mt-0.5 font-['Poppins']">Years</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight leading-none font-['Poppins']">Exp.</span>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col items-center justify-center text-center relative z-20 group w-48 h-48 shrink-0">
+                    <img src="assests/images/aboutCircle.png" alt=""
+                        class="w-full h-full object-contain absolute inset-0 z-0 select-none pointer-events-none">
+                    <div
+                        class="w-26 h-26 rounded-full bg-white text-[#7D0A22] flex flex-col justify-center items-center border-4 border-white/20 shadow-sm transition duration-300 group-hover:scale-105 relative z-10">
+                        <span
+                            class="text-sm font-black tracking-tighter leading-none font-[Playfair_Display]">60+</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight mt-0.5 font-['Poppins']">Students</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight leading-none font-['Poppins']">Trained</span>
+                    </div>
+                </div>
+
+                <div
+                    class="flex flex-col items-center justify-center text-center relative z-20 group w-48 h-48 shrink-0">
+                    <img src="assests/images/aboutCircle.png" alt=""
+                        class="w-full h-full object-contain absolute inset-0 z-0 select-none pointer-events-none">
+                    <div
+                        class="w-26 h-26 rounded-full bg-white text-[#7D0A22] flex flex-col justify-center items-center border-4 border-white/20 shadow-sm transition duration-300 group-hover:scale-105 relative z-10">
+                        <span
+                            class="text-sm font-black tracking-tighter leading-none font-[Playfair_Display]">99%</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight mt-0.5 font-['Poppins']">Positive</span>
+                        <span
+                            class="text-[10px] font-black uppercase tracking-tight leading-none font-['Poppins']">Results</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Our Top Course -->
+
+    <section class="w-full px-4 md:px-12 py-16 bg-white relative overflow-hidden mb-16 lg:mb-24 sm:mb-32">
+
+        <div class="absolute inset-x-0 top-23 md:top-25 h-[68%] opacity-90 pointer-events-none z-0 mix-blend-multiply">
+            <img src="assests/images/Courses-temp.png" alt="" class="w-full h-full object-cover object-center">
+        </div>
+
+        <div
+            class="absolute right-0 bottom-0 lg:bottom-4 w-72 sm:w-90 h-[70%] lg:h-[80%] pointer-events-none z-0 opacity-100 mix-blend-normal">
+            <img src="assests/images/Right-vector-course.png" alt=""
+                class="w-full h-full object-contain object-right-bottom">
+        </div>
+
+        <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center relative z-10">
+
+            <div class="lg:col-span-5 bg-[#FFFDF9] border-[3px] border-[#1B432C] 
+                rounded-[28px] p-5 sm:p-7 flex flex-col sm:flex-row gap-5 relative shadow-[0_12px_40px_rgba(0,0,0,0.05)] 
+                min-h-[480px] lg:-ml-4 z-10">
+
+                <div class="flex flex-col justify-between items-center relative sm:pr-4 shrink-0">
+                    <div class="absolute right-0 top-2 bottom-20 w-[1px] bg-gray-200 hidden sm:block"></div>
+
+                    <span
+                        class="tracking-[0.2em] text-[#111111] font-black text-[13px] uppercase font-[Playfair_Display] select-none whitespace-nowrap sm:[writing-mode:vertical-lr] sm:rotate-180 mb-6 sm:mb-0">
+                        Our Top Courses
+                    </span>
+
+                    <div class="flex sm:flex-col gap-2.5 z-10 bg-[#FFFDF9] py-2">
+                        <span
+                            class="w-2.5 h-2.5 rounded-full bg-gray-200 hover:bg-gray-300 transition duration-200 cursor-pointer"></span>
+                        <span
+                            class="w-2.5 h-2.5 rounded-full bg-[#7D0A22] scale-110 shadow-3xs transition duration-200 cursor-pointer"></span>
+                        <span
+                            class="w-2.5 h-2.5 rounded-full bg-gray-200 hover:bg-gray-300 transition duration-200 cursor-pointer"></span>
+                        <span
+                            class="w-2.5 h-2.5 rounded-full bg-gray-200 hover:bg-gray-300 transition duration-200 cursor-pointer"></span>
+                    </div>
+                </div>
+
+
+                <div
+                    class="flex-1 flex flex-col justify-between gap-3 max-w-[85%] sm:max-w-[82%] mx-auto mt-1 md:mt-3 z-10 relative sm:pr-2 sm:pl-2 sm:pb-2">
+
+                    <!-- ROW CARD ITEM 1 -->
+                    <div
+                        class="bg-[#FFF5E6] rounded-[16px] p-2 flex items-center gap-4 border border-amber-100/30 shadow-3xs group hover:bg-[#FFF2DC] transition-all duration-300 cursor-pointer">
+                        <div
+                            class="w-16 h-16 shrink-0 rounded-[12px] overflow-hidden bg-white shadow-3xs border border-amber-100/20">
+                            <img src="assests/images/course1.png" alt="Recorded Palmistry Course"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-gray-900 leading-snug tracking-wide font-body">Recorded
+                                Palmistry Course</h4>
+                            <div class="flex items-center gap-3 mt-1.5">
+                                <span class="text-[#7D0A22] text-sm font-black tracking-tight">₹ 30,000/-</span>
+                                <span class="text-amber-500 text-xs tracking-tighter">⭐⭐⭐⭐★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROW CARD ITEM 2 -->
+                    <div
+                        class="bg-[#FFF5E6] rounded-[16px] p-3 flex items-center gap-4 border border-amber-100/30 shadow-3xs group hover:bg-[#FFF2DC] transition-all duration-300 cursor-pointer">
+                        <div
+                            class="w-16 h-16 shrink-0 rounded-[12px] overflow-hidden bg-white shadow-3xs border border-amber-100/20">
+                            <img src="assests/images/course2.png" alt="Complete Numerology Program"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-gray-900 leading-snug tracking-wide font-body">Complete
+                                Numerology Program</h4>
+                            <div class="flex items-center gap-3 mt-1.5">
+                                <span class="text-[#7D0A22] text-sm font-black tracking-tight">₹ 10,000/-</span>
+                                <span class="text-amber-500 text-xs tracking-tighter">⭐⭐⭐⭐⭐</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROW CARD ITEM 3 -->
+                    <div
+                        class="bg-[#FFF5E6] rounded-[16px] p-3 flex items-center gap-4 border border-amber-100/30 shadow-3xs group hover:bg-[#FFF2DC] transition-all duration-300 cursor-pointer">
+                        <div
+                            class="w-16 h-16 shrink-0 rounded-[12px] overflow-hidden bg-white shadow-3xs border border-amber-100/20">
+                            <img src="assests/images/course3.png" alt="Adv. Master Class of palmistry"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-gray-900 leading-snug tracking-wide font-body">Adv. Master
+                                Class of palmistry</h4>
+                            <div class="flex items-center gap-3 mt-1.5">
+                                <span class="text-[#7D0A22] text-sm font-black tracking-tight">₹ 15,000/-</span>
+                                <span class="text-amber-500 text-xs tracking-tighter">⭐⭐⭐⭐★</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ROW CARD ITEM 4 -->
+                    <div
+                        class="bg-[#FFF5E6] rounded-[16px] p-3 flex items-center gap-4 border border-amber-100/30 shadow-3xs group hover:bg-[#FFF2DC] transition-all duration-300 cursor-pointer">
+                        <div
+                            class="w-16 h-16 shrink-0 rounded-[12px] overflow-hidden bg-white shadow-3xs border border-amber-100/20">
+                            <img src="assests/images/course3.png" alt="Adv. Master Class of palmistry"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        </div>
+                        <div class="flex-1">
+                            <h4 class="text-sm font-bold text-gray-900 leading-snug tracking-wide font-body">Adv. Master
+                                Class of palmistry</h4>
+                            <div class="flex items-center gap-3 mt-1.5">
+                                <span class="text-[#7D0A22] text-sm font-black tracking-tight">₹ 15,000/-</span>
+                                <span class="text-amber-500 text-xs tracking-tighter">⭐⭐⭐⭐★</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col justify-center pl-0 lg:pl-12 relative z-10 mt-8 lg:mt-0">
+                <span
+                    class="text-xs md:text-sm font-bold tracking-widest text-[#7D0A22] font-[Playfair_Display] mb-2 block">
+                    Courses
+                </span>
+                <h2
+                    class="text-2xl md:text-3xl font-black text-[#111111] font-[Playfair_Display] tracking-wide mb-5 leading-tight ">
+                    Our Top Courses
+                </h2>
+                <p
+                    class="text-sm md:text-base font-medium text-gray-700 font-[Inter] leading-relaxed max-w-xl mb-8 relative z-10">
+                    Discover powerful, easy-to-understand courses designed to help you master the true science of
+                    Palmistry and Numerology. Learn directly under Dr. Deobdut Choudharry with clear explanations,
+                    practical techniques, and real-life applications.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-4 sm:gap-5 relative z-10">
+                    <a href="#"
+                        class="bg-[#7D0A22] hover:bg-[#65081B] text-white font-['Poppins'] font-bold text-xs md:text-sm px-6 py-4 rounded-full flex items-center gap-3 shadow-md transition duration-300 transform hover:-translate-y-0.5 group">
+                        <div
+                            class="w-5 h-5 bg-white/20 rounded-full flex items-center justify-center text-[10px] group-hover:rotate-12 transition-transform">
+                            📡
+                        </div>
+                        Registration for Live classes
+                    </a>
+
+                    <a href="#"
+                        class="bg-[#1B432C] hover:bg-[#153523] text-white font-['Poppins'] font-bold text-xs md:text-sm px-6 py-4 rounded-full flex items-center gap-3 shadow-md transition duration-300 transform hover:-translate-y-0.5 group">
+                        <div
+                            class="w-5 h-5 bg-white/20 rounded-full flex items-center justify-center text-[10px] group-hover:scale-105 transition-transform">
+                            ▶️</div>
+                        View All Our Courses
+                    </a>
+                </div>
+            </div>
+
+
+
+        </div>
+    </section>
+    <!--  PRODUCTION "WHY CHOOSE US"  -->
+    <section class="w-full bg-[#7D0A22] text-white px-4 md:px-12 pb-24 relative mt-42 z-10">
+        <div class="max-w-[1320px] mx-auto bg-[#FCEFDA] rounded-[28px] border border-orange-100/40 shadow-xl relative
+             z-30 -translate-y-1/2 grid grid-cols-1 lg:grid-cols-12 items-stretch text-brand-dark overflow-hidden">
+
+            <!-- Form Fields Left Input Stack Split (Takes 7 Columns) -->
+            <form class="lg:col-span-7 p-6 sm:p-10 md:p-12 flex flex-col justify-center text-gray-900">
+                <h3 class="text-3xl md:text-4xl font-black font-[Playfair_Display] text-[#111111] tracking-wide mb-8">
+                    Get in Touch
+                </h3>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-start w-full font-['Poppins']">
+                    <!-- Stacked Left Fields -->
+                    <div class="space-y-4 flex flex-col w-full">
+                        <input type="text" placeholder="Your Name" required
+                            class="w-full bg-white border border-gray-200 rounded-lg px-4 py-3.5 text-sm font-medium font-body text-gray-800 placeholder-gray-400 outline-none focus:border-[#7D0A22]/50 transition duration-200">
+
+                        <input type="email" placeholder="Your Email Address" required
+                            class="w-full bg-white border border-gray-200 rounded-lg px-4 py-3.5 text-sm font-medium font-body text-gray-800 placeholder-gray-400 outline-none focus:border-[#7D0A22]/50 transition duration-200">
+
+                        <input type="tel" placeholder="Your Phone Number" required
+                            class="w-full bg-white border border-gray-200 rounded-lg px-4 py-3.5 text-sm font-medium font-body text-gray-800 placeholder-gray-400 outline-none focus:border-[#7D0A22]/50 transition duration-200">
+                    </div>
+
+                    <!-- Right Message Area & Trigger CTA -->
+                    <div class="space-y-4 flex flex-col justify-between h-full w-full">
+                        <textarea placeholder="Share Your Concern Here..." rows="4" required
+                            class="w-full bg-white border border-gray-200 rounded-lg px-4 py-3.5 text-sm font-medium font-body text-gray-800 placeholder-gray-400 outline-none focus:border-[#7D0A22]/50 transition duration-200 resize-none h-[116px]"></textarea>
+
+                        <button type="submit"
+                            class="w-full bg-[#F3E03B] hover:bg-[#dcb524] text-[#111111] font-body font-black text-xs uppercase tracking-wider py-4 rounded-lg flex items-center justify-center gap-2 shadow-sm transition duration-200 active:scale-[0.99]">
+                            Share Now! ➔
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Right Poster Banner Graphic Framework Split (Takes 5 Columns) -->
+            <div
+                class="lg:col-span-5 bg-[#1B432C] relative overflow-hidden flex items-center justify-center min-h-[280px] lg:min-h-full">
+                <div class="absolute inset-0 opacity-100 flex items-center justify-center">
+                    <!-- Exact Local Graphic Map for the Guru Vector Image inside layout -->
+                    <img src="assests/images/Astro-guru.png" alt="Astrology Services Banner"
+                        class="w-full h-full object-cover object-center">
+                </div>
+            </div>
+        </div>
+
+
+        <div
+            class="absolute top-0 md:top-2 left-1/2 -translate-x-1/2 w-[320px] h-[320px] md:w-[750px] md:h-[650px] opacity-80 pointer-events-none z-0 mix-blend-screen">
+            <img src="assests/images/About-astrology-circle-orance-dots.png" alt=""
+                class="w-full h-full object-contain animate-[spin_100s_linear_infinite]">
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full h-48 md:h-80 opacity-55 pointer-events-none z-0">
+            <img src="assests/images/courses-temp.png" alt="" class="w-full h-full object-contain object-left-bottom">
+        </div>
+
+
+        <div class="relative z-10 max-w-4xl mx-auto text-center -mt-14 md:-mt-6 mb-8 md:mb-16 px-4">
+
+            <span
+                class="block text-xs md:text-sm font-bold tracking-widest text-[#F3E03B] uppercase font-[Playfair_Display] mb-2 md:mb-3">
+                Why Dr. Deobdut
+            </span>
+
+            <h2
+                class="text-2xl md:text-3xl font-black font-[Playfair_Display] text-white tracking-wide mb-4 md:mb-5 leading-tight">
+                Why Should You Choose Dr. Deobdut ?
+            </h2>
+
+            <p class="text-xs md:text-sm font-normal text-white/80 font-[Inter] max-w-2xl mx-auto leading-relaxed px-1">
+                At The Prophecy, we combine deep ancient knowledge with modern practical understanding to help you learn
+                Palmistry and Numerology with clarity, confidence, and purpose.
+            </p>
+
+        </div>
+
+        <!-- 3 poly gon cards with whyicons -->
+        <!-- ==========================================================================
+     CORE CARDS GRID MATRIX (FIXED OVERFLOW & BALANCED HEIGHT)
+     ========================================================================== -->
+        <div
+            class="relative z-10 max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-20 items-stretch pt-16 px-4">
+
+            <!-- CARD 1: 19+ Years of Expertise -->
+            <div class="relative group select-none min-h-[340px] md:min-h-[380px] pt-8">
+
+                <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#7D0A22] border-4 border-white/10 flex items-center justify-center shadow-[0_4px_15px_rgba(0,0,0,0.4)] z-50">
+                    <div
+                        class="w-11 h-11 rounded-full bg-[#7D0A22] border border-white/20 flex items-center justify-center text-white text-lg font-bold shadow-inner group-hover:scale-105 transition-transform duration-300">
+                        <img src="assests/images/whyicon1.png" alt="Expertise Icon" class="w-full h-full p-1.5 block">
+                    </div>
+                    <span
+                        class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 bg-[#8EC641] rounded-full border border-[#7D0A22] shadow-sm"></span>
+                </div>
+
+                <div
+                    class="w-full h-full pt-16 pb-10 px-6 flex flex-col items-center text-center backdrop-blur-md transition-all duration-300 bg-white/[0.03] border border-white/15 rounded-2xl group-hover:bg-white/[0.07] group-hover:border-white/25 shadow-[0_15px_35px_rgba(0,0,0,0.2)] lg:[clip-path:polygon(0_4%,_100%_0%,_100%_96%,_0_100%)] absolute inset-0 z-0">
+                </div>
+
+                <div class="relative z-10 pt-12 pb-2 px-4 flex flex-col items-center text-center">
+                    <h4
+                        class="text-lg md:text-xl font-bold font-[Playfair_Display] mb-3 tracking-wide text-white leading-tight">
+                        19+ Years of<br>Expertise
+                    </h4>
+                    <div class="w-10 h-[1px] bg-white/15 mb-4 group-hover:w-16 transition-all duration-300"></div>
+                    <p class="text-xs md:text-sm text-white/70 font-[Inter] leading-relaxed font-normal px-2">
+                        Learn directly from Dr. Deobdut Choudharry, a seasoned Palmistry & Numerology expert with nearly
+                        two decades of real-world experience.
+                    </p>
+                </div>
+
+            </div>
+            <!-- CARD 2: Clear & Practical Teaching Style -->
+            <div class="relative group select-none min-h-[340px] md:min-h-[380px] pt-8">
+
+                <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#7D0A22] border-4 border-white/10 flex items-center justify-center shadow-[0_4px_15px_rgba(0,0,0,0.4)] z-50">
+                    <div
+                        class="w-11 h-11 rounded-full bg-[#7D0A22] border border-white/20 flex items-center justify-center text-white text-lg font-bold shadow-inner group-hover:scale-105 transition-transform duration-300">
+                        <img src="assests/images/whyicon2.png" alt="Teaching Style Icon"
+                            class="w-full h-full object-contain p-1.5 block">
+                    </div>
+                    <span
+                        class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 bg-[#8EC641] rounded-full border border-[#7D0A22] shadow-sm"></span>
+                </div>
+
+                <div
+                    class="w-full h-full pt-16 pb-10 px-6 flex flex-col items-center text-center backdrop-blur-md transition-all duration-300 bg-white/[0.03] border border-white/15 rounded-2xl group-hover:bg-white/[0.07] group-hover:border-white/25 shadow-[0_15px_35px_rgba(0,0,0,0.2)] lg:[clip-path:polygon(0_0%,_100%_4%,_100%_100%,_0_96%)] absolute inset-0 z-0">
+                </div>
+
+                <div class="relative z-10 pt-12 pb-2 px-4 flex flex-col items-center text-center">
+                    <h4
+                        class="text-lg md:text-xl font-bold font-[Playfair_Display] mb-3 tracking-wide text-white leading-tight">
+                        Clear & Practical<br>Teaching Style
+                    </h4>
+                    <div class="w-10 h-[1px] bg-white/15 mb-4 group-hover:w-16 transition-all duration-300"></div>
+                    <p class="text-xs md:text-sm text-white/70 font-[Inter] leading-relaxed font-normal px-2">
+                        Complex concepts are explained in simple, logical, and easy-to-apply methods so students
+                        understand and remember effortlessly.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- CARD 3: Authentic Vedic Knowledge -->
+            <div class="relative group select-none min-h-[340px] md:min-h-[380px] pt-8">
+
+                <!-- 1. FLOATING ICON WINDOW (Outside clipped area) -->
+                <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#7D0A22] border-4 border-white/10 flex items-center justify-center shadow-[0_4px_15px_rgba(0,0,0,0.4)] z-50">
+                    <div
+                        class="w-11 h-11 rounded-full bg-[#7D0A22] border border-white/20 flex items-center justify-center text-white text-lg font-bold shadow-inner group-hover:scale-105 transition-transform duration-300">
+                        <img src="assests/images/whyicon3.png" alt="Vedic Knowledge Icon"
+                            class="w-full h-full object-contain p-1.5 block">
+                    </div>
+                    <span
+                        class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 bg-[#8EC641] rounded-full border border-[#7D0A22] shadow-sm"></span>
+                </div>
+
+                <!-- 2. THE BACKGROUND SKEWED SHAPE CARD -->
+                <div
+                    class="w-full h-full pt-16 pb-10 px-6 flex flex-col items-center text-center backdrop-blur-md transition-all duration-300 bg-white/[0.03] border border-white/15 rounded-2xl group-hover:bg-white/[0.07] group-hover:border-white/25 shadow-[0_15px_35px_rgba(0,0,0,0.2)] lg:[clip-path:polygon(0_4%,_100%_0%,_100%_96%,_0_100%)] absolute inset-0 z-0">
+                </div>
+
+                <!-- 3. INNER CONTENT CONTAINER LAYER -->
+                <div class="relative z-10 pt-12 pb-2 px-4 flex flex-col items-center text-center">
+                    <h4
+                        class="text-lg md:text-xl font-[Playfair_Display] font-heading mb-3 tracking-wide text-white leading-tight">
+                        Authentic Vedic<br>Knowledge
+                    </h4>
+                    <div class="w-10 h-[1px] bg-white/15 mb-4 group-hover:w-16 transition-all duration-300"></div>
+                    <p class="text-xs md:text-sm text-white/70 font-[Inter] leading-relaxed font-normal px-2">
+                        Backed by a PhD in Vedic Astrology, the teachings are rooted in genuine principles—not myths or
+                        shortcuts.
+                    </p>
+                </div>
+
+            </div>
+            <div class="relative group select-none min-h-[340px] md:min-h-[380px] pt-8">
+
+                <div
+                    class="absolute top-0 left-1/2 -translate-x-1/2 w-16 h-16 rounded-full bg-[#7D0A22] border-4 border-white/10 flex items-center justify-center shadow-[0_4px_15px_rgba(0,0,0,0.4)] z-50">
+                    <div
+                        class="w-11 h-11 rounded-full bg-[#7D0A22] border border-white/20 flex items-center justify-center text-white text-lg font-bold shadow-inner group-hover:scale-105 transition-transform duration-300">
+                        <img src="assests/images/whyicon4.png" alt="Guidance Icon"
+                            class="w-full h-full object-contain p-1.5 block">
+                    </div>
+                    <span
+                        class="absolute -top-1 left-1/2 -translate-x-1/2 w-2.5 h-2.5 bg-[#8EC641] rounded-full border border-[#7D0A22] shadow-sm"></span>
+                </div>
+
+                <div
+                    class="w-full h-full pt-16 pb-10 px-6 flex flex-col items-center text-center backdrop-blur-md transition-all duration-300 bg-white/[0.03] border border-white/15 rounded-2xl group-hover:bg-white/[0.07] group-hover:border-white/25 shadow-[0_15px_35px_rgba(0,0,0,0.2)] lg:[clip-path:polygon(0_4%,_100%_0%,_100%_96%,_0_100%)] absolute inset-0 z-0">
+                </div>
+
+                <div class="relative z-10 pt-12 pb-2 px-4 flex flex-col items-center text-center">
+                    <h4
+                        class="text-lg md:text-xl font-bold font-[Playfair_Display] mb-3 tracking-wide text-white leading-tight">
+                        Life-Changing<br>Guidance
+                    </h4>
+                    <div class="w-10 h-[1px] bg-white/15 mb-4 group-hover:w-16 transition-all duration-300"></div>
+                    <p class="text-xs md:text-sm text-white/70 font-[Inter] leading-relaxed font-normal px-2">
+                        Students receive practical remedies and personalised insights that create real positive shifts
+                        in life, energy, and destiny.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Products section -->
+    <section class="w-full px-4 md:px-12 py-16 bg-[#FAF6EB]">
+        <div
+            class="max-w-[1320px] mx-auto bg-[#F5EFE0]/50 border border-amber-100/40 rounded-[32px] p-6 sm:p-10 md:p-12 relative overflow-hidden shadow-2xs">
+
+            <div class="absolute inset-0 opacity-78 pointer-events-none mix-blend-multiply bg-cover bg-center"
+                style="background-image: url('assests/images/Product-temp.png');">
+            </div>
+
+            <div class="relative z-10 text-center max-w-2xl mx-auto mb-10">
+                <span
+                    class="block text-xs md:text-sm font-extrabold font-[Playfair_Display] tracking-widest text-[#7D0A22] uppercase font-body mb-2.5">
+                    Products
+                </span>
+                <h2
+                    class="text-3xl md:text-[42px] font-black font-heading text-[#111111] leading-tight mb-4 tracking-wide font-[Playfair_Display]">
+                    Premium Astrology Books & Life Remedies
+                </h2>
+                <p
+                    class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed max-w-xl mx-auto font-['Poppins']">
+                    Explore authentic books and effective remedies designed by Dr. Deobdut Choudharry to help you
+                    understand yourself better and bring balance into your life.
+                </p>
+            </div>
+
+            <div class="relative z-10 flex justify-center mb-12">
+                <div
+                    class="inline-flex bg-white rounded-full p-1 border border-gray-200/60 shadow-3xs max-w-full overflow-x-auto">
+                    <button
+                        class="font-[Poppins] bg-[#7D0A22] text-white text-xs md:text-sm font-body font-bold px-6 py-2.5 rounded-full shadow-xs cursor-pointer select-none whitespace-nowrap transition duration-200">
+                        Astrology Books
+                    </button>
+                    <button
+                        class="font-[Poppins]  text-gray-700 hover:text-[#7D0A22] text-xs md:text-sm font-body font-bold px-6 py-2.5 rounded-full cursor-pointer select-none whitespace-nowrap transition duration-200">
+                        Astrology Remedies
+                    </button>
+                </div>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+
+                <div
+                    class="bg-white rounded-[20px] p-4 border border-gray-100/70 shadow-3xs flex flex-col justify-between group transition duration-300 hover:shadow-xs hover:scale-[1.01]">
+                    <div class="w-full">
+                        <div
+                            class="w-full aspect-square rounded-[14px] overflow-hidden bg-gray-50 mb-4 border border-gray-100/50">
+                            <img src="assests/images/Service4.png" alt="The Little Book of Astrology"
+                                class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                        </div>
+                        <h3
+                            class="font-[Poppins] text-sm md:text-base font-extrabold font-heading text-[#111111] tracking-wide mb-3 leading-snug px-0.5">
+                            The Little Book of Astrology
+                        </h3>
+                    </div>
+
+                    <div class="w-full pt-3 border-t border-gray-100 flex items-center justify-between px-0.5 mt-2">
+                        <span class="text-[#7D0A22] font-black text-sm tracking-tight">₹ 300/-</span>
+                        <div class="text-amber-500 text-[11px] tracking-tighter">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-[20px] p-4 border border-gray-100/70 shadow-3xs flex flex-col justify-between group transition duration-300 hover:shadow-xs hover:scale-[1.01]">
+                    <div class="w-full">
+                        <div
+                            class="w-full aspect-square rounded-[14px] overflow-hidden bg-gray-50 mb-4 border border-gray-100/50">
+                            <img src="assests/images/Product2.png" alt="Astrology for the Soul"
+                                class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                        </div>
+                        <h3
+                            class="text-sm md:text-base font-extrabold font-[Poppins] font-heading text-[#111111] tracking-wide mb-3 leading-snug px-0.5">
+                            Astrology for the Soul
+                        </h3>
+                    </div>
+
+                    <div class="w-full pt-3 border-t border-gray-100 flex items-center justify-between px-0.5 mt-2">
+                        <span class="text-[#7D0A22] font-black text-sm tracking-tight">₹ 500/-</span>
+                        <div class="text-amber-500 text-[11px] tracking-tighter">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-[20px] p-4 border border-gray-100/70 shadow-3xs flex flex-col justify-between group transition duration-300 hover:shadow-xs hover:scale-[1.01]">
+                    <div class="w-full">
+                        <div
+                            class="w-full aspect-square rounded-[14px] overflow-hidden bg-gray-50 mb-4 border border-gray-100/50">
+                            <img src="assests/images/Product3.png" alt="The Astrology"
+                                class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                        </div>
+                        <h3
+                            class="text-sm md:text-base font-[Poppins] font-extrabold font-heading text-[#111111] tracking-wide mb-3 leading-snug px-0.5">
+                            The Astrology
+                        </h3>
+                    </div>
+
+                    <div class="w-full pt-3 border-t border-gray-100 flex items-center justify-between px-0.5 mt-2">
+                        <span class="text-[#7D0A22] font-black text-sm tracking-tight">₹ 200/-</span>
+                        <div class="text-amber-500 text-[11px] tracking-tighter">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-[20px] p-4 border border-gray-100/70 shadow-3xs flex flex-col justify-between group transition duration-300 hover:shadow-xs hover:scale-[1.01]">
+                    <div class="w-full">
+                        <div
+                            class="w-full aspect-square rounded-[14px] overflow-hidden bg-gray-50 mb-4 border border-gray-100/50">
+                            <img src="assests/images/Product4.png" alt="The Hidden Secrets"
+                                class="w-full h-full object-cover group-hover:scale-103 transition duration-500">
+                        </div>
+                        <h3
+                            class="font-[Poppins] text-sm md:text-base font-extrabold font-heading text-[#111111] tracking-wide mb-3 leading-snug px-0.5">
+                            The Hidden Secrets
+                        </h3>
+                    </div>
+
+                    <div class="w-full pt-3 border-t border-gray-100 flex items-center justify-between px-0.5 mt-2">
+                        <span class="text-[#7D0A22] font-black text-sm tracking-tight">₹ 1,000/-</span>
+                        <div class="text-amber-500 text-[11px] tracking-tighter">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Hand section -->
+
+<section class="w-full bg-white py-20 relative overflow-hidden font-body">
+
+    <!-- 1. CORE SECTION TITLE HEADER ZONE -->
+    <div class="relative z-20 max-w-3xl mx-auto text-center mb-12 px-4">
+        <span class="block text-xs md:text-sm font-extrabold tracking-widest text-[#7D0A22] uppercase mb-2.5 font-[Playfair_Display]">
+            Our Expertise
+        </span>
+        <h2 class="text-3xl md:text-[44px] font-black font-heading text-[#111111] leading-tight mb-5 tracking-wide font-[Playfair_Display]">
+            Palm Reading
+        </h2>
+        <p class="text-sm md:text-m font-medium text-gray-600 max-w-xl mx-auto leading-relaxed font-[Poppins]">
+            Palm reading, also called palmistry, is the practice of understanding a person's personality, emotions, strengths, and tendencies by looking at the lines, mounts, and shapes of the hand.
+        </p>
+    </div>
+
+    <!-- 2. MAIN GEOMETRIC DESKTOP LAYOUT GRAPH MATRIX -->
+    <div class="max-w-[1440px] mx-auto relative min-h-[580px] lg:min-h-[540px] flex flex-col lg:flex-row items-center justify-between z-10 px-4 md:px-12 gap-12 lg:gap-0">
+
+        <!-- BACKGROUND TEMPLATE IMAGES OVERLAY FRAME SHAPES -->
+        <div class="absolute left-0 top-0 bottom-0 w-[50%] pointer-events-none z-0 hidden lg:block overflow-hidden">
+            <img src="assests/images/Left-handtemp.png" alt="" class="w-full h-full object-cover object-left">
+        </div>
+        
+        <div class="absolute right-0 top-0 bottom-0 w-[50%] pointer-events-none z-0 hidden lg:block overflow-hidden">
+            <img src="assests/images/Right-handtemp.png" alt="" class="w-full h-full object-cover object-right">
+        </div>
+
+        <!-- ==========================================================================
+             COLUMN 1: LEFT SUB-GRID CONTENT SIDE NODE (BLACK ON MOBILE, WHITE ON WEB)
+             ========================================================================== -->
+        <div class="w-full lg:w-[35%] flex flex-col gap-12 z-10 text-left text-brand-dark lg:text-white px-2">
+
+            <!-- LINE ITEM 1: LIFE LINE -->
+            <div class="flex flex-row items-start gap-4 w-full">
+                <div class="w-14 h-14 shrink-0 flex items-center justify-center cursor-pointer">
+                    <!-- Senior Tuning: Invert filter will ONLY apply on desktop (lg:), mobile will stay normal/black -->
+                    <img src="assests/images/whyicon1.png" alt="" class="w-full h-full object-contain lg:invert lg:brightness-[10]">
+                </div>
+                <div class="space-y-1.5 text-left">
+                    <h4 class="text-base font-black tracking-wide font-heading text-[#7D0A22] lg:text-white leading-tight">
+                        Life Line – <br class="hidden lg:block">
+                        <span class="font-medium text-sm text-gray-800 lg:text-white/90">Take Care of Your Energy</span>
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-600 lg:text-white/70 font-medium max-w-sm text-left leading-relaxed">
+                        Focus on building routines that protect your physical and emotional energy.
+                    </p>
+                </div>
+            </div>
+
+            <!-- LINE ITEM 2: HEART LINE -->
+            <div class="flex flex-row items-start gap-4 w-full">
+                <div class="w-14 h-14 shrink-0 flex items-center justify-center cursor-pointer">
+                    <img src="assests/images/whyicon4.png" alt="" class="w-full h-full object-contain lg:invert lg:brightness-[10]">
+                </div>
+                <div class="space-y-1.5 text-left">
+                    <h4 class="text-base font-black tracking-wide font-heading text-[#7D0A22] lg:text-white leading-tight">
+                        Heart Line – <br class="hidden lg:block">
+                        <span class="font-medium text-sm text-gray-800 lg:text-white/90">Communicate Clearly</span>
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-600 lg:text-white/70 font-medium max-w-sm text-left leading-relaxed">
+                        Whether in love, friendship, or work, express your feelings honestly.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- COLUMN 2: CENTRAL INTERACTIVE PALMISTRY GRAPH VECTOR FRAME -->
+        <div class="w-full lg:w-[30%] flex flex-col items-center justify-center relative z-10 py-6">
+            <div class="w-72 h-72 sm:w-85 sm:h-85 md:w-100 md:h-100 relative flex items-center justify-center scale-105 md:scale-110">
+                <div class="absolute inset-0 w-full h-full opacity-100 scale-110 pointer-events-none mix-blend-multiply z-10">
+                    <img src="assests/images/About-astrology-circle-orance-dots.png" alt="" class="w-full h-full object-contain animate-[spin_120s_linear_infinite]">
+                </div>
+                <div class="relative w-[100%] h-[100%] flex items-center justify-center drop-shadow-[0_10px_25px_rgba(0,0,0,0.12)] 
+                pointer-events-none top-11">
+                    <img src="assests/images/Hand.png" alt="Traditional Palmistry Mapping Chart" class="w-full h-full object-contain">
+                </div>
+            </div>
+            <div class="mt-17 relative z-30 left-4">
+                <a href="tel:+919065705311" class="bg-[#1B432C] hover:bg-[#153523] text-white font-bold text-xs md:text-sm px-6 py-3.5 rounded-full flex items-center gap-2.5 shadow-md transition duration-300 transform hover:-translate-y-0.5 whitespace-nowrap">
+                    <div class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px]">
+                        <i class="fa-solid fa-phone-volume" style="color: rgb(255, 255, 255);"></i>
+
+                    </div>
+                    Talk to Astrologer
+                </a>
+            </div>
+        </div>
+
+        <!-- ==========================================================================
+             COLUMN 3: RIGHT SUB-GRID CONTENT SIDE NODE (BLACK ON MOBILE, WHITE ON WEB)
+             ========================================================================= -->
+        <div class="w-full lg:w-[35%] flex flex-col gap-12 z-10 text-center lg:text-right text-brand-dark lg:text-white px-2 items-center lg:items-end">
+
+            <!-- LINE ITEM 3: HEAD LINE -->
+            <div class="flex flex-col lg:flex-row-reverse items-center lg:items-start gap-4 w-full">
+                <div class="w-14 h-14 shrink-0 flex items-center justify-center cursor-pointer">
+                    <img src="assests/images/whyicon2.png" alt="" class="w-full h-full object-contain lg:invert lg:brightness-[10]">
+                </div>
+                <div class="space-y-1.5 text-center lg:text-right">
+                    <h4 class="text-base font-black tracking-wide font-heading text-[#7D0A22] lg:text-white leading-tight">
+                        Head Line – <br class="hidden lg:block">
+                        <span class="font-medium text-sm text-gray-800 lg:text-white/90">Trust Your Ideas and Skills</span>
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-600 lg:text-white/70 font-medium max-w-sm text-center lg:text-right leading-relaxed">
+                        You have strong personal insights. Start acting on your ideas instead of overthinking.
+                    </p>
+                </div>
+            </div>
+
+            <!-- LINE ITEM 4: FATE LINE -->
+            <div class="flex flex-col lg:flex-row-reverse items-center lg:items-start gap-4 w-full">
+                <div class="w-14 h-14 shrink-0 flex items-center justify-center cursor-pointer">
+                    <img src="assests/images/whyicon3.png" alt="" class="w-full h-full object-contain lg:invert lg:brightness-[10]">
+                </div>
+                <div class="space-y-1.5 text-center lg:text-right">
+                    <h4 class="text-base font-black tracking-wide font-heading text-[#7D0A22] lg:text-white leading-tight">
+                        Fate Line – <br class="hidden lg:block">
+                        <span class="font-medium text-sm text-gray-800 lg:text-white/90">Be Ready for New Opportunities</span>
+                    </h4>
+                    <p class="text-xs md:text-sm text-gray-600 lg:text-white/70 font-medium max-w-sm text-center lg:text-right leading-relaxed">
+                        Life may bring new chances—career, learning, or personal growth.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+   <!-- Testimonial section -->
+  <section class="w-full bg-white px-1 md:px-12 pb-20 relative z-10 font-body mt-20">
+    <img src="assests/images/Product-temp.png" alt=""
+        class="top-25 w-full h-full object-contain absolute inset-0 -z-0 mix-blend-multiply pointer-events-none">
+
+    <div class="max-w-[1220px] mx-auto bg-[#F3E03B] rounded-[28px] p-5 sm:p-10 md:p-12 relative overflow-hidden shadow-md -translate-y-12 z-20">
+        <div class="absolute inset-y-0 right-0 w-full sm:w-[50%] md:w-[60%] h-full opacity-75 pointer-events-none z-0 mix-blend-multiply ">
+            <img src="assests/images/yellow-banner1.png" alt="" class="w-full h-full object-cover object-right">
+        </div>
+        <div class="relative z-10 text-center max-w-3xl mx-auto flex flex-col items-center">
+            <h2 class="font-[Playfair_Display] text-3xl md:text-4xl lg:text-[40px] font-black font-heading text-[#7D0A22] leading-tight mb-4 tracking-wide">
+                Let’s Shape Your Cosmic Journey!
+            </h2>
+            <p class="text-sm md:text-xl font-bold text-[#111111]/85 max-w-2xl leading-relaxed mb-8 font-['Poppins']">
+                Ready to align your life with the stars? Connect with us today for personalized astrological guidance crafted to illuminate your path.
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-4 w-full">
+                <a href="https://wa.me/919065705311" target="_blank"
+                    class="bg-white hover:bg-gray-50 text-gray-900 font-body font-black text-xs md:text-sm px-6 py-3.5 rounded-full flex items-center gap-2.5 shadow-xs transition duration-200 transform hover:-translate-y-0.5">
+                    <span class="text-base text-emerald-600">💬</span>
+                    Chat with Astrologer
+                </a>
+                <a href="tel:+919065705311"
+                    class="bg-[#1B432C] hover:bg-[#153523] text-white font-body font-bold text-xs md:text-sm px-6 py-3.5 rounded-full flex items-center gap-2.5 shadow-md transition duration-200 transform hover:-translate-y-0.5">
+                    <div class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px]">
+                        <i class="fa-solid fa-phone-volume" style="color: rgb(255, 255, 255);"></i>
+
+                    </div>
+                    Talk to Astrologer
+                </a>
+            </div>
         </div>
     </div>
 
-    <!-- Main Navigation Header Components  -->
-    
-    <script src="assets/js/script.js"></script>
+    <div class="max-w-[1440px] mx-auto mt-6 relative px-2">
+        <div class="text-center mb-10">
+            <span class="block text-xs md:text-sm font-extrabold tracking-widest text-[#7D0A22] uppercase mb-2">
+                Client Reviews
+            </span>
+            <h3 class="text-3xl md:text-[42px] font-black font-heading text-[#111111] tracking-wide">
+                Testimonial
+            </h3>
+        </div>
+
+        <div class="relative w-full flex items-center">
+            <button class="absolute -left-2 md:-left-4 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#F3E03B] hover:bg-[#dcb524] text-gray-900 border border-amber-200 shadow-md flex items-center justify-center text-sm font-bold z-30 cursor-pointer transition duration-150 active:scale-95">❮</button>
+
+            <div class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch overflow-hidden px-4">
+
+                <div class="bg-white rounded-[20px] p-5 md:p-6 border border-gray-100 shadow-2xs flex flex-col justify-between min-h-[260px] group transition duration-300 hover:shadow-xs">
+                    <p class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed mb-6">
+                        Thank you! Can you please share what you liked? I would like to keep that up in the future as well. Really thanks for the workshop I really learnt and enjoyed all the sessons Thanks guru ji Radhe Radhe
+                    </p>
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between mt-auto">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-sm shrink-0">👤</div>
+                            <span class="text-xs md:text-sm font-black text-gray-900 font-body">Anil Kumar</span>
+                        </div>
+                        <div class="text-amber-500 text-[11px] tracking-tighter shrink-0 select-none">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-[20px] p-5 md:p-6 border border-gray-100 shadow-2xs hidden md:flex flex-col justify-between min-h-[260px] group transition duration-300 hover:shadow-xs">
+                    <p class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed mb-6">
+                        Thank you! Can you please share what you liked? I would like to keep that up in the future as well. There are so many things which I liked. I have learnt so many new and exciting things about Palmistry which I didn't know before and it helped me to get rid of misconceptions about Palmistry. Now I know that there is a Mystic Cross on my hand so I must go ahead with Palmistry as a career. Thanks.
+                    </p>
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between mt-auto">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-sm shrink-0">👤</div>
+                            <span class="text-xs md:text-sm font-black text-gray-900 font-body">Anil Kumar</span>
+                        </div>
+                        <div class="text-amber-500 text-[11px] tracking-tighter shrink-0 select-none">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-[20px] p-5 md:p-6 border border-gray-100 shadow-2xs hidden lg:flex flex-col justify-between min-h-[260px] group transition duration-300 hover:shadow-xs">
+                    <p class="text-xs md:text-sm font-medium text-gray-600 font-body leading-relaxed mb-6">
+                        Thanks! Can you share with me what you liked? so that I can keep that up in the future.<br><br>New knowledge learned
+                    </p>
+                    <div class="pt-4 border-t border-gray-100 flex items-center justify-between mt-auto">
+                        <div class="flex items-center gap-2.5">
+                            <div class="w-9 h-9 rounded-full bg-blue-500/10 text-blue-600 flex items-center justify-center font-bold text-sm shrink-0">👤</div>
+                            <span class="text-xs md:text-sm font-black text-gray-900 font-body">Anil Kumar</span>
+                        </div>
+                        <div class="text-amber-500 text-[11px] tracking-tighter shrink-0 select-none">⭐⭐⭐⭐★</div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="absolute -right-2 md:-right-4 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-[#F3E03B] hover:bg-[#dcb524] text-gray-900 border border-amber-200 shadow-md flex items-center justify-center text-sm font-bold z-30 cursor-pointer transition duration-150 active:scale-95">❯</button>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <!-- FAQ Section -->
+    <section class="w-full px-4 md:px-12 py-16 mt-26 md:mt-34 bg-[#FAF6EB] relative overflow-hidden font-body">
+
+        <div class="absolute inset-0 opacity-80 pointer-events-none z-10 mix-blend-multiply bg-cover bg-center"
+            style="background-image: url('assests/images/FAQ-temp.png');">
+        </div>
+
+        <div class="relative z-10 max-w-3xl mx-auto text-center mb-14">
+            <span class="block text-xs md:text-sm font-extrabold tracking-widest text-[#7D0A22] uppercase mb-2.5">
+                FAQ's
+            </span>
+            <h2 class="text-3xl md:text-[42px] font-black text-[#111111] font-heading tracking-wide">
+                Frequently Asked Questions
+            </h2>
+        </div>
+
+        <div
+            class="relative z-10 max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4 items-start px-2">
+
+            <div class="space-y-4 w-full">
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-1" class="peer hidden" checked>
+                    <label for="faq-1"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">What services does Dr. Deobdut Choudharry offer?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            We provide Palmistry consultations, Numerology sessions, professional courses, practical
+                            remedies, and personalised life guidance.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-2" class="peer hidden">
+                    <label for="faq-2"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">How accurate are Palmistry and Numerology readings?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Our readings are deeply rooted in authentic Vedic sciences and empirical PhD research study.
+                            Accuracy relies on correct data charts and expert analysis.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-3" class="peer hidden">
+                    <label for="faq-3"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">Do you offer online classes?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Yes, we organize full interactive digital webinars and online certification batches for
+                            worldwide students via live streams.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-4" class="peer hidden">
+                    <label for="faq-4"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">Can beginners join your courses?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Absolutely! All programs are systematically structured from foundational baselines up to
+                            master methodologies, making it perfect for beginners.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-5" class="peer hidden">
+                    <label for="faq-5"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">How long are the courses?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Course schedules range from 4-week short masterclasses to comprehensive 3-month absolute
+                            deep training systems.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="space-y-4 w-full">
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-6" class="peer hidden" checked>
+                    <label for="faq-6"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">What remedies do you provide?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Offending belonging promotion provision can be oh consulted ourselves it. Blessing welcomed
+                            ladyship she met humoured sir breeding her.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-7" class="peer hidden">
+                    <label for="faq-7"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">How can I book a consultation?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            You can instantly click the "Talk to Astrologer" headers button or route direct
+                            communication lines using our integrated lead capturing widgets.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-8" class="peer hidden">
+                    <label for="faq-8"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">Do you provide certificates after completing the course?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Yes, authentic physical validation credentials and digital certificates signed by Dr.
+                            Deobdut are handed out post successful code graduation tests.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-9" class="peer hidden">
+                    <label for="faq-9"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">What should I prepare before a consultation?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Kindly keep clean high-resolution shots of your palms ready along with precise timeline
+                            tracking configurations for date, birth hour, and region.
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-100 rounded-xl shadow-2xs overflow-hidden transition-all duration-300">
+                    <input type="checkbox" id="faq-10" class="peer hidden">
+                    <label for="faq-10"
+                        class="w-full flex items-center justify-between text-left p-5 md:p-6 font-body font-bold text-sm md:text-base text-gray-900 gap-4 cursor-pointer group select-none">
+                        <span class="tracking-wide">Are your consultations and courses result-oriented?</span>
+                        <span class="text-xl md:text-2xl font-normal text-[#7D0A22] leading-none shrink-0 select-none">
+                            <span class="inline-block transition-transform duration-300">+</span>
+                        </span>
+                    </label>
+                    <div
+                        class="max-h-0 opacity-0 transition-all duration-300 ease-in-out border-t border-transparent peer-checked:max-h-40 peer-checked:opacity-100 peer-checked:border-gray-50/50 peer-checked:pb-6">
+                        <div class="px-5 md:px-6 text-xs md:text-sm font-medium text-gray-600 leading-relaxed pt-3">
+                            Absolutely, our complete track data record shows verified 99% feedback loops tracking
+                            strategic improvements in candidate life-changing parameters.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <style>
+        .faq-item:has(input:checked) label span span span {
+            transform: rotate(45deg);
+        }
+    </style>
+
+
+    <!-- icons boxes -->
+    <section class="w-full bg-white px-4 md:px-12 py-12 font-body">
+        <div class="max-w-[1440px] mx-auto grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5 items-stretch px-2 font-['Poppins']">
+
+            <!-- CARD 1: Founded In 2005 -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <!-- Icon Mask Wrapper Window -->
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <img src="assests/images/faq-icon1.png" alt="Founded Icon" class="w-full h-full object-contain">
+                </div>
+                <!-- Typography Standard Text -->
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[120px]">
+                    Founded<br>in 2005
+                </h4>
+            </div>
+
+            <!-- CARD 2: 90+ Happy Clients -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <img src="assests/images/faq-icon2.png" alt="Happy Clients Icon"
+                        class="w-full h-full object-contain">
+                </div>
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[120px]">
+                    90+ Happy<br>Clients
+                </h4>
+            </div>
+
+            <!-- CARD 3: Students From 20+ Countries -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <img src="assests/images/faq-icon3.png" alt="Global Students Icon"
+                        class="w-full h-full object-contain">
+                </div>
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[140px]">
+                    Students From<br>20+ Countries
+                </h4>
+            </div>
+
+            <!-- CARD 4: 25+ Premium Products -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <img src="assests/images/faq-icon4.png" alt="Products Icon" class="w-full h-full object-contain">
+                </div>
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[130px]">
+                    25+ Premium<br>Products
+                </h4>
+            </div>
+
+            <!-- CARD 5: 24/7 Services -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <img src="assests/images/faq-icon5.png" alt="Support Icon" class="w-full h-full object-contain">
+                </div>
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[120px]">
+                    24/7<br>Services
+                </h4>
+            </div>
+
+            <!-- CARD 6: 60+ Students Trained -->
+            <div
+                class="bg-[#FCEFDA]/80 border border-orange-100/30 rounded-[18px] p-4 flex flex-col items-center justify-center text-center aspect-square transition duration-300 hover:bg-[#FCEFDA] hover:scale-[1.02] shadow-3xs group">
+                <div
+                    class="w-14 h-14 flex items-center justify-center mb-4 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                    <!-- Humne direct local database mapping standard par asset point link kar diya hai -->
+                    <img src="assests/images/faq-icon6.png" alt="Trained Students Icon"
+                        class="w-full h-full object-contain">
+                </div>
+                <h4
+                    class="text-xs sm:text-sm font-extrabold text-gray-900 font-heading leading-snug tracking-wide max-w-[120px]">
+                    60+ Students<br>Trained
+                </h4>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer section -->
+
+    <footer class="w-full bg-[#111111] text-gray-300 relative z-10 pt-40 md:pt-32 pb-2 px-4 md:px-12 mt-28 font-body">
+
+        <!-- 1. TOP OVERLAPPING BANNER - FLUSH LEFT WITH 0 GAP -->
+        <div
+            class="max-w-[1320px] bg-[#F3E03B] rounded-br-[24px] rounded-tr-[12px] p-6 sm:p-10 md:py-8 md:px-12 absolute left-0 right-4 -top-20 md:-top-24 z-20 flex flex-col md:flex-row justify-between items-center gap-6 shadow-md">
+            <div class="text-center md:text-left ">
+                <h2 class="text-xl md:text-3xl font-black font-heading text-[#7D0A22] tracking-wide mb-1.5 font-[Playfair_Display]">
+                    Unlock Your Destiny Today!
+                </h2>
+                <p class="text-xs md:text-sm font-bold text-gray-900/90 font-[Poppins]">
+                    Learn Palmistry & Numerology from Dr. Deobdut Choudharry.
+                </p>
+            </div>
+
+            <!-- CTA Trigger Button -->
+            <a href="tel:+919065705311"
+                class="font-[Poppins]  bg-[#1B432C] hover:bg-[#153523] text-white font-bold text-xs md:text-sm px-6 py-3.5 rounded-full flex items-center gap-2.5 shrink-0 shadow-sm transition duration-200 transform hover:-translate-y-0.5">
+                <div class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px]">
+                    <i class="fa-solid fa-phone-volume text-white"></i>
+                </div>
+                Talk to Astrologer
+            </a>
+        </div>
+
+        <!-- UPPER DECK: 70% AND 30% GRID SYSTEM -->
+        <div
+            class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-10 gap-8 pb-12 items-start border-b border-gray-800/40">
+
+            <!-- [LEFT COMPONENT]: 70%  -->
+            <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-y-12 gap-x-6 font-['Poppins']">
+                <!-- ROW 1 / COL 1: Services -->
+                <div>
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        Services
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Palmistry Consultations</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Numerology Analysis</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Palmistry & Numerology</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Personal Life Guidance</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ROW 1 / COL 2: Shop -->
+                <div>
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        Shop
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Palmistry Course</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Numerology Course</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Advanced Occult Science
+                                Programs</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Live & Demo Classes</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- ROW 1 / COL 3: About Us -->
+                <div>
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        About Us
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Dr. Deobdut Choudharry</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Blog</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Shop</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Ask Question</a></li>
+                    </ul>
+                </div>
+
+                <!-- ROW 2 / COL 1: Calculator -->
+                <div>
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        Calculator
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Birth Chart / Kundli
+                                Calculator</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Rashi Calculator</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Sun Sign Calculator</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Rising Sign Calculator</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Nakshatra Calculator</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Dasha / Mahadasha
+                                Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- ROW 2 / COL 2: Locations -->
+                <div>
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        Locations
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Nodia</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Gurugram</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                    </ul>
+                </div>
+
+                <!-- ROW 2 / COL 3: wertyu -->
+                <div>
+                    <h3
+                        class="text-black font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        wertyu
+                    </h3>
+                    <ul class="space-y-3.5 text-xs md:text-sm font-medium text-gray-400">
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Nodia</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Gurugram</a>
+                        </li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                        <li><a href="#" class="hover:text-[#F3E03B] transition duration-150">Astrology in Delhi</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- [RIGHT COMPONENT]: 30% -->
+            <div class="lg:col-span-3 w-full">
+                <div class="lg:col-span-3 space-y-5 font-['Poppins']">
+                    <h3
+                        class="text-white font-bold text-sm md:text-base tracking-wide font-heading pb-2 border-b border-gray-700/50 mb-5">
+                        Contact Info
+                    </h3>
+
+                    <!-- Contacts List Panel Items -->
+                    <div class="space-y-4 text-xs md:text-sm font-medium text-gray-400 mb-8 d-md-grid font-['Poppins']">
+                        <div class="flex items-center gap-3">
+
+                            <i class="fa-solid fa-phone-volume text-[#F3E03B]"></i>
+                            <p class="leading-relaxed mt-1 ">Phone : </p>
+                            <a href="tel:+919065705311" class="hover:text-white transition">+91 9065705311</a>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-[#F3E03B]"></i>
+                            <p class="leading-relaxed mt-1">Email : </p>
+                            <a href="mailto:deobdutchoudharry@gmail.com"
+                                class="hover:text-white transition break-all">deobdutchoudharry@gmail.com</a>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-[#F3E03B] mt-1"></i>
+                            <p class="leading-relaxed mt-1">Address :</p>
+                            <p class="leading-relaxed">Tagore Road, Ramgarh Cantt-829122 (Jharkhand)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white/[0.09] border border-white/15 rounded-[20px] p-6 shadow-inner space-y-7 text-col">
+                    <h4 class="text-2xl md:text-3xl font-bold font-heading text-white tracking-wide leading-tight mb-4 font-[Playfair_Display]">
+                        Join our Newsletters Today!
+                    </h4>
+                    <input type="email" placeholder="Enter Email I'd" required
+                        class="w-full bg-white border border-transparent rounded-lg px-4 py-3 text-xs md:text-sm font-medium text-gray-800 placeholder-gray-400 outline-none focus:bg-white transition duration-200">
+                    <button type="submit"
+                        class="font-[Poppins]  w-full bg-[#F3E03B] hover:bg-[#dcb524] text-gray-900 font-body font-black text-xs uppercase tracking-wider py-3.5 rounded-full flex items-center justify-center gap-2 shadow-sm transition duration-200 active:scale-[0.99] cursor-pointer">
+                        Subscribe Now! ➔
+                    </button>
+                    </form>
+                </div>
+
+            </div>
+
+
+            <div class="flex items-center gap-4">
+                Follow Us:
+                <a href="#"
+                    class="w-8 h-8 rounded-full bg-white/[0.04] border border-white/10 hover:bg-blue-600/20 hover:border-blue-600/40 transition flex items-center justify-center text-blue-500 group">
+                    <i class="fa-brands fa-facebook-f text-base group-hover:scale-110 transition-transform"></i>
+                </a>
+                <a href="#"
+                    class="w-8 h-8 rounded-full bg-white/[0.04] border border-white/10 hover:bg-pink-600/20 hover:border-pink-600/40 transition flex items-center justify-center text-pink-500 group">
+                    <i class="fa-brands fa-instagram text-base group-hover:scale-110 transition-transform"></i>
+                </a>
+                <a href="#"
+                    class="w-8 h-8 rounded-full bg-white/[0.04] border border-white/10 hover:bg-cyan-700/20 hover:border-cyan-700/40 transition flex items-center justify-center text-cyan-500 group">
+                    <i class="fa-brands fa-linkedin-in text-base group-hover:scale-110 transition-transform"></i>
+                </a>
+                <a href="#"
+                    class="w-8 h-8 rounded-full bg-white/[0.04] border border-white/10 hover:bg-red-600/20 hover:border-red-600/40 transition flex items-center justify-center text-red-500 group">
+                    <i class="fa-brands fa-youtube text-base group-hover:scale-110 transition-transform"></i>
+                </a>
+            </div>
+
+
+    </footer>
+
+    <!-- =========social icons========= -->
+
+
+    <div
+        class="pt-3 pb-3 border-t border-gray-800/30 text-center w-full block clear-both mx-auto relative z-10 bg-black">
+        <p class="text-[11px] md:text-xs font-medium text-gray-500 tracking-wide text-center w-full">
+            Copyright © 2025 Design by <span class="text-gray-400 font-bold">Battersea Web Expert</span>
+        </p>
+    </div>
+
+
+
 </body>
+
 </html>
